@@ -1,0 +1,24 @@
+node_modules/
+dist/
+build/
+.pnpm-store/
+.cache/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+tmp/
+
+# 安卓签名与本地配置，绝不提交
+*.keystore
+*.jks
+keystore.properties
+android/local.properties
+android/.gradle/
+android/app/build/
+android/capacitor-cordova-android-plugins/
+*.apk
+*.aab
+.idea/
+*.iml

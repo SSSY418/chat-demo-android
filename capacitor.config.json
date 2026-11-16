@@ -1,0 +1,9 @@
+{
+  "appId": "com.jingyu.chat",
+  "appName": "Chat",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  }
+}
