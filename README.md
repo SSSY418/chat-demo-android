@@ -60,4 +60,4 @@ src/
 
 ## License
 
-[MIT + AI restriction](LICENSE). The build copies the license to `dist/LICENSE`; include it when distributing the app. Third-party dependencies are subject to their own licenses.
+[MIT + NO CLAUDE](LICENSE)（MITNC-1.0）. The build copies the license to `dist/LICENSE`; include it when distributing the app. Third-party dependencies are subject to their own licenses.
